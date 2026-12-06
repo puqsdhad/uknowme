@@ -17,7 +17,7 @@
 
 ## WVLGram
 
-> **⚠️ WVLGram (Wann Vlife Telegram) adalah modifikasi dari Pyrogram, dan hanya dipergunakan untuk SAYA SENDIRI - PROJECT pribadi. Dilarang keras download atau pakai sembarangan, karena ada kode rahasia & khusus SAYA SENDIRI**
+> **⚠️ WVLGram (Wann Vlife Telegram) adalah modifikasi dari Pyrogram, dan hanya dipergunakan untuk SAYA SENDIRI - PROJECT pribadi. Dilarang keras download atau pakai sembarangan, karena ada kode rahasia & khusus SAYA SENDIRI. Tidak digunakan untuk HACKING, Hanya untuk memudahkan SAYA sebagai developer untuk management PROJECT saya.**
 >
 >
 > Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots.
