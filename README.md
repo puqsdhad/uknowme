@@ -17,9 +17,8 @@
 
 ## WVLGram
 
-> **⚠️ WVLGram (Wann Vlife Telegram) adalah modifikasi dari Pyrogram, dan hanya dipergunakan untuk komunitas pribadi.**
+> **⚠️ WVLGram (Wann Vlife Telegram) adalah modifikasi dari Pyrogram, dan hanya dipergunakan untuk SAYA SENDIRI - PROJECT pribadi. Dilarang keras download atau pakai sembarangan, karena ada kode rahasia & khusus SAYA SENDIRI**
 >
-> **Support & Updates:** [t.me/WannnKW](https://t.me/WannnKW)
 >
 > Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots.
 > Support Effect Emoji in chat
